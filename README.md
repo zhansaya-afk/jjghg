@@ -2,6 +2,8 @@
 
 Не диагноз: шкала риска, ориентировочный диапазон Hb и отчёт для врача по фото нижней конъюнктивы и склеры.
 
+**Мобильное приложение (MVP): [HemaVision Lite](https://zhansaya-afk.github.io/hemavision-lite/)** — офлайн-PWA на русском и казахском, код: [github.com/zhansaya-afk/hemavision-lite](https://github.com/zhansaya-afk/hemavision-lite). Этот репозиторий — исследовательская база приложения: формулы цвета, сегментация, проверка моделей (`scripts/evaluate.py`), фантом-эксперимент.
+
 - Прототип v11: [notebooks/anemia_screening_v11.ipynb](notebooks/anemia_screening_v11.ipynb) — [Open in Colab](https://colab.research.google.com/github/zhansaya-afk/jjghg/blob/main/notebooks/anemia_screening_v11.ipynb). Архив: его детская часть (CP-AnemiC, `cp_anemic_features.npz`) устарела — датасет исключён 2026-10-19.
 - Обучение и проверка (тонкий блокнот, код берётся из `main`): [notebooks/colab_train.ipynb](notebooks/colab_train.ipynb) — [Open in Colab](https://colab.research.google.com/github/zhansaya-afk/jjghg/blob/main/notebooks/colab_train.ipynb).
 - Прототип v12: [notebooks/anemia_screening_v12.ipynb](notebooks/anemia_screening_v12.ipynb) — [Open in Colab](https://colab.research.google.com/github/zhansaya-afk/jjghg/blob/main/notebooks/anemia_screening_v12.ipynb).
