@@ -113,7 +113,7 @@ def test_rules_still_win_over_kazakh_kb():
 
 
 def test_unknown_kazakh_question_says_dont_know_in_kazakh():
-    out = answer("Тісімді емдетуге бола ма?", build_facts(*SAMPLE_CARDS[0][1:]))
+    out = answer("Татуировка жасатуға бола ма?", build_facts(*SAMPLE_CARDS[0][1:]))
     assert out["mode"] in ("dont_know", "out_of_scope") and out["lang"] == "kk"
     assert len(KK_LETTERS.findall(out["text"])) >= 3
 
