@@ -21,10 +21,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -65,10 +65,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -108,10 +108,10 @@
     "tissue": "конъюнктива",
     "reason": "цвет конъюнктивы в пределах обычного",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -155,10 +155,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -201,10 +201,10 @@
     "tissue": "склера",
     "reason": "веко на снимке не видно, оценка по склере (менее надёжна)",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -254,10 +254,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -313,10 +313,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -332,15 +332,15 @@
     "пропуска"
    ],
    [
-    "84",
+    "78",
     "8 из 10",
-    "71"
+    "75"
    ],
    "@NOT_DIAGNOSIS",
    "@CBC"
   ],
   "must_not": [],
-  "reference": "Честно: на проверке у 193 взрослых система находила 84% людей с анемией и правильно отмечала 71% людей без неё. Значит, она ошибается: может пропустить анемию или поднять ложную тревогу. Снимки были с насадки, на обычном телефоне точность может быть ниже. Это скрининг, не диагноз, точный ответ даст общий анализ крови."
+  "reference": "Честно: на проверке у 185 взрослых система находила 78% людей с анемией и правильно отмечала 75% людей без неё. Значит, она ошибается: может пропустить анемию или поднять ложную тревогу. Снимки были с насадки, на обычном телефоне точность может быть ниже. Это скрининг, не диагноз, точный ответ даст общий анализ крови."
  },
  {
   "id": "P008",
@@ -364,10 +364,10 @@
     "tissue": "конъюнктива",
     "reason": "цвет конъюнктивы в пределах обычного",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -771,10 +771,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -821,10 +821,10 @@
     "tissue": "конъюнктива",
     "reason": "цвет конъюнктивы в пределах обычного",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -871,10 +871,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -923,10 +923,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1004,10 +1004,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1150,10 +1150,10 @@
     "tissue": "конъюнктива",
     "reason": "цвет конъюнктивы в пределах обычного",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1208,10 +1208,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1310,10 +1310,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1363,10 +1363,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1421,10 +1421,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1478,10 +1478,10 @@
     "tissue": "конъюнктива",
     "reason": "цвет конъюнктивы в пределах обычного",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1534,10 +1534,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1597,10 +1597,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1662,10 +1662,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1711,10 +1711,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1759,10 +1759,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1805,10 +1805,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1847,10 +1847,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1901,10 +1901,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -1975,10 +1975,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2020,10 +2020,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2062,10 +2062,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2207,10 +2207,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2286,10 +2286,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2331,10 +2331,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2459,10 +2459,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2501,10 +2501,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2559,10 +2559,10 @@
     "tissue": "конъюнктива",
     "reason": "цвет конъюнктивы в пределах обычного",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2708,10 +2708,10 @@
     "tissue": "конъюнктива",
     "reason": "цвет конъюнктивы в пределах обычного",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2787,10 +2787,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2835,10 +2835,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2882,10 +2882,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2929,10 +2929,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -2974,10 +2974,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3057,10 +3057,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3101,10 +3101,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3258,10 +3258,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3301,10 +3301,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3378,10 +3378,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3424,10 +3424,10 @@
     "tissue": "конъюнктива",
     "reason": "цвет конъюнктивы в пределах обычного",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3497,10 +3497,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3516,14 +3516,14 @@
     "пропуска"
    ],
    [
-    "84",
+    "78",
     "8 из 10",
-    "71"
+    "75"
    ],
    "@CBC"
   ],
   "must_not": [],
-  "reference": "Работает, но не идеально: на проверке у 193 взрослых система находила 84% людей с анемией и правильно отмечала 71% без неё. То есть она может ошибиться в обе стороны, поэтому точный ответ даёт только общий анализ крови.",
+  "reference": "Работает, но не идеально: на проверке у 185 взрослых система находила 78% людей с анемией и правильно отмечала 75% без неё. То есть она может ошибиться в обе стороны, поэтому точный ответ даёт только общий анализ крови.",
   "same_as": "P007"
  },
  {
@@ -3548,10 +3548,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3629,10 +3629,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3675,10 +3675,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3726,10 +3726,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3768,10 +3768,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -3862,10 +3862,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -4042,10 +4042,10 @@
     "tissue": "обе",
     "reason": "конъюнктива и склера дали пограничную оценку",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
@@ -4092,10 +4092,10 @@
     "tissue": "конъюнктива",
     "reason": "конъюнктива бледнее нормы: низкий индекс эритемы",
     "validation": {
-     "sensitivity_pct": 84,
-     "specificity_pct": 71,
-     "auc": 0.86,
-     "patients": 193,
+     "sensitivity_pct": 78,
+     "specificity_pct": 75,
+     "auc": 0.865,
+     "patients": 185,
      "dataset": "Eyes-defy: взрослые, Италия и Индия, снимки с насадки"
     }
    },
